@@ -1,0 +1,16 @@
+{
+  "name": "audiostats-ai",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=/audiostats-ai/"
+  },
+  "dependencies": {
+    "@audiotool/nexus": "0.0.23"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
